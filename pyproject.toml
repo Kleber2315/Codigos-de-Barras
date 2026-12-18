@@ -1,0 +1,6 @@
+[tool.sonar]
+projectKey = "Prueba-CB"
+projectName = "Prueba CB"
+host.url = "http://192.168.150.193:9000"
+sources = "."
+sourceEncoding = "UTF-8"
