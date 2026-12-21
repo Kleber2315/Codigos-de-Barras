@@ -1,6 +1,8 @@
+
 [tool.sonar]
-projectKey = "Prueba-CB"
-projectName = "Prueba CB"
-host.url = "http://192.168.150.193:9000"
+projectKey = "Kleber2315_Codigos-de-Barras_6b4af03f-9109-47ca-aa1f-7a8fe8836d1c"
+projectName = "Codigos de Barras"
+host.url = "https://registered-links-cms-information.trycloudflare.com"
 sources = "."
 sourceEncoding = "UTF-8"
+exclusions = ["build/**", "venv/**", "__pycache__/**", ".scannerwork/**"]
